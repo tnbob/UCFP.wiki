@@ -10,8 +10,9 @@ Interaction with database expects certain tables with expected schema be present
 mysql -u <username> -p ucfp < ./schema/schema.sql
 
 
-To run website
-    git clone https://github.com/tnbob/UCFP
+To run website, clone the repo using following command.
+
+git clone https://github.com/tnbob/UCFP
 
 Code will be in directory UCFP.
 
