@@ -10,4 +10,10 @@ mysql -u <username> -p ucfp < ./schema/schema.sql
 
 Copy everything to your webserver document root and open localhost/land.php. 
 
+if you are lucky and my webserver is running, you can check current status at (73 dot 140 dot 55 dot 48)
+ 
+http://<ipaddress>/land.php
+user dot ucfp AT gmail.com
+passwd12
+
 And start contributing! :-)
