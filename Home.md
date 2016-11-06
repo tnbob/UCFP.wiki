@@ -11,7 +11,7 @@ mysql -u <username> -p ucfp < ./schema/schema.sql
 
 
 To run website
-# git clone https://github.com/tnbob/UCFP
+    git clone https://github.com/tnbob/UCFP
 
 Code will be in directory UCFP.
 
