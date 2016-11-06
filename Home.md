@@ -7,3 +7,7 @@ To run the UCFP website, you need following
 
 Interaction with database expects certain tables with expected schema be present in database ucfp. To create schema and database just run
 mysql < ./schema/schema.sql
+
+Copy everything to your webserver document root and open localhost/land.php. 
+
+And start contributing! :-)
