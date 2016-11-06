@@ -9,12 +9,14 @@ Interaction with database expects certain tables with expected schema be present
 
 mysql -u <username> -p ucfp < ./schema/schema.sql
 
-Copy everything to your webserver document root and open localhost/land.php. 
 
-if you are lucky and my webserver is running, you can check current status at (73 dot 140 dot 55 dot 48)
- 
-http://ipaddress/land.php
-user.ucfp@gmail.com
-passwd12
+To run website
+# git clone https://github.com/tnbob/UCFP
+
+Code will be in directory UCFP.
+
+Copy everything to your webserver document root OR symlink document root to UCFP.
+
+In your favorite browser navigate to - localhost/land.php
 
 And start contributing! :-)
